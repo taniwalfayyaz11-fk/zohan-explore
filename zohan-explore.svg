@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150">
+  <title>Zohan Explore</title>
+  <g>
+    <!-- Sun -->
+    <circle cx="76" cy="31" r="20" fill="#E5A43B"/>
+
+    <!-- Mountains -->
+    <path d="M5 99 L38 56 L53 73 L77 35 L105 72 L117 61 L148 99 L112 85 L103 72 L91 85 L77 57 L58 85 L39 72 L24 91 Z"
+          fill="#104638"/>
+    <!-- Snow accents -->
+    <path d="M66 52 L77 35 L91 57 L81 52 L77 47 L72 56 Z"
+          fill="#FFFFFF"/>
+    <path d="M34 62 L38 56 L47 67 L39 64 Z" fill="#FFFFFF"/>
+
+    <!-- Winding trail -->
+    <path d="M76 78 C98 85 115 86 104 94 C94 101 73 103 57 112 C77 109 113 103 126 94 C137 86 114 81 96 78 Z"
+          fill="#E5A43B"/>
+    <path d="M76 78 C98 85 115 86 104 94 C94 101 73 103 57 112 C77 109 113 103 126 94 C137 86 114 81 96 78"
+          fill="none" stroke="#104638" stroke-width="3"/>
+  </g>
+
+  <!-- Brand name -->
+  <text x="165" y="78" font-family="Georgia, serif"
+        font-size="49" font-weight="bold" fill="#104638">Zohan</text>
+  <text x="315" y="78" font-family="Georgia, serif"
+        font-size="49" font-weight="bold" fill="#E5A43B">Explore</text>
+
+  <!-- Tagline -->
+  <path d="M166 105 H195 M425 105 H455"
+        stroke="#E5A43B" stroke-width="2"/>
+  <text x="207" y="111" font-family="Arial, sans-serif"
+        font-size="15" letter-spacing="2" fill="#104638">
+    Discover Beyond the Ordinary
+  </text>
+</svg>

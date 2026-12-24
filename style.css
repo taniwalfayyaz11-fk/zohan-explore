@@ -1,0 +1,787 @@
+body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  background: #f8f7f1;
+  overflow-x: hidden;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  position: relative;
+  right: -50px;
+}
+header nav li a {
+  text-decoration: none;
+  color: #104638;
+  font-family: sans-serif;
+  font-weight: 602;
+  font-size: 15px;
+}
+
+header button {
+  padding: 9px 8px;
+  font-size: 14px;
+  border-radius: 29px;
+  border: none;
+  background: #104638;
+  color: white;
+  height: 40px;
+  margin-top: 10px;
+  width: 1599px;
+  display: flex;
+  cursor: pointer;
+  position: relative;
+  right: -80px;
+  top: -5px;
+  justify-content: center;
+  align-items: center;
+}
+header button .fa-arrow-right {
+  position: relative;
+  right: -7px;
+  font-size: 12px;
+}
+
+header .all {
+  display: flex;
+  gap: 150px;
+  height: 50px;
+  padding: 22px 130px;
+  background: #f8f7f1;
+}
+
+header nav .active {
+  position: relative;
+}
+header nav .active::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  left: 0;
+  background: #e5a43b;
+  top: 30px;
+}
+header nav ul li a {
+  position: relative;
+}
+
+header nav ul li a:hover::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  left: 0;
+  background: #e5a43b;
+  top: 30px;
+}
+
+.logo img {
+  width: 220px;
+  height: auto;
+  display: block;
+  cursor: pointer;
+}
+
+.hero {
+  width: 100%;
+  height: 420px;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 70, 0.4)),
+    url("pladicon2012acacias-boat-4899802_1920.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero .contet {
+  position: relative;
+  right: -140px;
+  bottom: -59px;
+}
+.hero .contet span {
+  font-size: 15px;
+  font-family: sans-serif;
+  color: #e5a43b;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+.hero .contet h2 {
+  color: white;
+  font-size: 40px;
+  font-family: sans-serif;
+  font-weight: 800;
+  position: relative;
+  top: -15px;
+}
+.hero .contet .afghan {
+  font-size: 42px;
+  font-family: sans-serif;
+  font-weight: 800;
+  color: #e5a43b;
+  text-transform: lowercase;
+  text-transform: capitalize;
+}
+
+.hero p {
+  font-size: 19px;
+  font-family: sans-serif;
+  color: white;
+  width: 410px;
+  position: relative;
+  top: -22px;
+  right: -4px;
+}
+
+.hero button {
+  padding: 14px 20px;
+  position: relative;
+  top: 60px;
+  right: -142px;
+  border-radius: 17px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transform: translate(3px, -15px);
+}
+.hero button:nth-last-of-type(2) {
+  background: #e5a43b;
+  color: #104638;
+  font-family: sans-serif;
+  font-weight: 600;
+}
+.hero button:nth-last-of-type(1) {
+  background: none;
+  border: 1px solid lightgrey;
+  color: white;
+  position: relative;
+  right: -160px;
+  font-family: sans-serif;
+  font-weight: 700;
+}
+
+.destination {
+  background: #f8f7f1;
+}
+.destination .content {
+  position: relative;
+  right: -150px;
+  bottom: -50px;
+}
+.destination .content span {
+  font-size: 15px;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #e5a43b;
+}
+.destination .content h3 {
+  font-size: 35px;
+  color: #104638;
+  font-family: sans-serif;
+  position: relative;
+  top: -18px;
+}
+
+.destination .flc {
+  display: flex;
+  gap: 740px;
+}
+.destination .flc span:nth-last-of-type(1) {
+  font-weight: 100;
+  text-transform: lowercase;
+  text-transform: capitalize;
+  color: #243d38;
+  letter-spacing: 0.5px;
+  position: relative;
+  top: -10px;
+  cursor: pointer;
+}
+.destination .card img {
+  width: 300px;
+  position: relative;
+  left: -15px;
+  border-radius: 12px 12px 0 0;
+}
+.destination .card h3 {
+  font-size: 18px;
+  margin-top: 45px;
+}
+.destination .card h5 {
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 100;
+  color: #444;
+  position: relative;
+  top: -33px;
+  left: -2px;
+}
+
+.destination .card .fa-location-dot {
+  color: #243d38;
+}
+.destination .card p {
+  font-size: 14px;
+  font-family: sans-serif;
+  color: #444;
+  position: relative;
+  top: -40px;
+  width: 260px;
+  letter-spacing: 0.6px;
+  line-height: 1.4;
+}
+.destination .card button {
+  background: none;
+  border: none;
+  color: #245d38;
+  font-size: 18px;
+  position: relative;
+  top: -45px;
+  letter-spacing: 0.7px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.destination .card .fa-arrow-right {
+  font-size: 12px;
+}
+.destination .card {
+  width: 270px;
+  padding: 0 15px;
+  background: white;
+  border-radius: 12px;
+  height: 388px;
+}
+.destination .first {
+  display: flex;
+  gap: 70px;
+}
+.destination .card:nth-last-of-type(1) img {
+  height: 190px;
+}
+
+.destination .card:nth-last-of-type(3) img {
+  height: 190px;
+}
+.destination .card:nth-last-of-type(2) img {
+  height: 190px;
+}
+.destination .second {
+  display: flex;
+  gap: 73px;
+  position: relative;
+  bottom: -40px;
+}
+.destination .second .card:nth-last-of-type(3) {
+  position: relative;
+  right: -5px;
+}
+
+.travel {
+  position: relative;
+  bottom: -210px;
+  background: #e1e5df;
+  height: 190px;
+}
+.travel .content {
+  position: relative;
+  right: -165px;
+  bottom: -45px;
+}
+.travel .content span {
+  font-size: 15px;
+  font-family: sans-serif;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #106638;
+}
+.travel .content h3 {
+  font-size: 42px;
+  letter-spacing: 1.2px;
+  color: #104338;
+  position: relative;
+  top: -27px;
+  line-height: 1;
+}
+
+.travel .feature img {
+  border: 2px solid #245d38;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+.travel .feature h4 {
+  font-size: 17px;
+  font-family: sans-serif;
+  color: #244d38;
+  position: relative;
+  top: -11px;
+}
+.travel .feature p {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  font-family: sans-serif;
+  color: #245d38;
+  position: relative;
+  top: -27px;
+}
+.travel .content {
+  display: flex;
+  gap: 50px;
+}
+
+.travel .features {
+  display: flex;
+  gap: 42px;
+  position: relative;
+  top: -19px;
+}
+
+.travel .feature {
+  position: relative;
+}
+
+.travel .feature::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 10px;
+  height: 70%;
+  border-left: 1px solid #c5d0c8;
+}
+
+.tours {
+  position: relative;
+  bottom: -310px;
+  right: -171px;
+}
+
+.tours span {
+  font-size: 15px;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #e5a43b;
+}
+.tours h3 {
+  font-size: 35px;
+  color: #104638;
+  font-family: sans-serif;
+  position: relative;
+  top: -18px;
+}
+
+.tours .flc {
+  display: flex;
+  gap: 740px;
+}
+
+.tours .flc span:nth-last-of-type(1) {
+  font-weight: 100;
+  text-transform: lowercase;
+  text-transform: capitalize;
+  color: #243d38;
+  letter-spacing: 0.5px;
+  position: relative;
+
+  right: -90px;
+  cursor: pointer;
+}
+
+.tours .card img {
+  width: 180px;
+  height: 160px;
+  border-radius: 12px 12px 12px 11px;
+}
+.tours .card h3 {
+  font-size: 17px;
+}
+.tours .ftf {
+  display: flex;
+  position: relative;
+  top: -18px;
+}
+.tours .ftf h5 {
+  position: relative;
+  top: -27px;
+  right: -7px;
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 500;
+  color: #444;
+}
+.tours .ftf h5:nth-last-of-type(1) {
+  position: relative;
+  right: -21px;
+  top: -28px;
+}
+.tours .ftf h5:nth-last-of-type(2) {
+  position: relative;
+  top: -28px;
+}
+.tours .ftf span {
+  position: relative;
+  right: -13px;
+  top: -6px;
+  color: #444;
+}
+.tours .ftf .fa-hourglass-half {
+  color: #245d38;
+  font-size: 12px;
+  position: relative;
+  top: -2px;
+}
+
+.tours .smae {
+  display: flex;
+  gap: 7px;
+  position: relative;
+  top: -60px;
+}
+.tours .smae span {
+  color: #444;
+  font-weight: 400;
+  text-transform: lowercase;
+}
+.tours .smae p {
+  position: relative;
+  top: -14px;
+  color: #222;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.tours .price {
+  position: relative;
+  top: -87px;
+  right: -113px;
+  font-size: 17px;
+  color: #222;
+}
+.tours button {
+  padding: 9px 25px;
+  font-size: 13px;
+  font-family: sans-serif;
+  border-radius: 29px;
+  border: none;
+  background: #e5a43b;
+  color: #ffffff;
+  font-weight: 600;
+  position: relative;
+  top: -64px;
+  left: -49px;
+  cursor: pointer;
+}
+.tours .card .flex {
+  display: flex;
+  gap: 18px;
+}
+.tours .card {
+  border: 1px solid lightgrey;
+  width: 368px;
+  height: 166px;
+  border-radius: 19px;
+  background: white;
+}
+.tours .card .content {
+  position: relative;
+  bottom: -15px;
+}
+
+.tours .first {
+  display: flex;
+  gap: 16px;
+}
+.tours .second {
+  position: relative;
+  bottom: -30px;
+}
+
+.tours .second .card:nth-last-of-type(2) {
+  position: relative;
+  right: -387px;
+  top: -168px;
+}
+
+.tours .second .card:nth-last-of-type(1) {
+  position: relative;
+  right: -776px;
+  top: -335px;
+}
+.about img {
+  width: 705px;
+  color: red;
+  height: 480px;
+}
+.about {
+  position: relative;
+  bottom: -430px;
+  right: -90px;
+}
+.about span {
+  font-size: 13px;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #e5a43b;
+  letter-spacing: 0.5px;
+}
+.about h3 {
+  font-size: 32px;
+  color: #104638;
+  font-family: sans-serif;
+  position: relative;
+  top: -18px;
+}
+.about p {
+  font-size: 14px;
+  font-family: sans-serif;
+  letter-spacing: 0.7px;
+  line-height: 1.4;
+  color: #103138;
+}
+.about button {
+  padding: 9px 8px;
+  font-size: 14px;
+  border-radius: 29px;
+  border: none;
+  background: #243d38;
+  color: white;
+  height: 40px;
+  margin-top: 10px;
+  width: 155px;
+  display: flex;
+  cursor: pointer;
+  position: relative;
+  top: -24px;
+  justify-content: center;
+  align-items: center;
+}
+.about .fa-arrow-right {
+  position: relative;
+  right: -6px;
+}
+.about .flex {
+  display: flex;
+  gap: 20px;
+}
+.about .content {
+  position: relative;
+  bottom: -80px;
+}
+
+.about p {
+  position: relative;
+  top: -32px;
+}
+
+.testimonials {
+  position: relative;
+  bottom: -470px;
+  right: -190px;
+}
+
+.testimonials span {
+  font-size: 15px;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #e5a43b;
+}
+.testimonials h3 {
+  font-size: 35px;
+  color: #104638;
+  font-family: sans-serif;
+  position: relative;
+  top: -23px;
+}
+.testimonials img {
+  width: 75px;
+}
+.testimonials .card h2 {
+  font-size: 15px;
+  font-family: sans-serif;
+}
+.testimonials .card h3 {
+  font-size: 17px;
+  transform: translate(0, 11px);
+  color: #666;
+  font-weight: 100;
+}
+.testimonials .fa-star {
+  position: relative;
+  top: -18px;
+  font-size: 14px;
+}
+.testimonials .card p {
+  font-size: 16px;
+  font-family: sans-serif;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  position: relative;
+  top: -21px;
+  color: #555;
+}
+.testimonials .card .flex {
+  display: flex;
+  gap: 20px;
+}
+.testimonials .card {
+  border: 1px solid lightgrey;
+  width: 470px;
+  padding: 12px 20px;
+  height: 182px;
+  border-radius: 12px;
+  background: white;
+}
+
+.testimonials .cards {
+  display: flex;
+}
+
+.testimonials .card:nth-child(2) {
+  position: relative;
+  right: -520px;
+  top: -213px;
+}
+.testimonials .boxes img {
+  width: 68px;
+  border-radius: 50%;
+}
+.testimonials .boxes {
+  position: relative;
+  bottom: -20px;
+}
+.testimonials .boxes .card:nth-last-of-type(1) {
+  transform: translate(23px, 5px);
+}
+
+.subscribe {
+  position: relative;
+  bottom: -380px;
+  padding: 40px 199px;
+}
+.subscribe .flc .fa-envelope {
+  font-size: 45px;
+}
+.subscribe .flc h3 {
+  font-size: 28px;
+  font-family: sans-seri;
+  color: white;
+  transform: translate(0, 3px);
+}
+.subscribe .flc p {
+  font-size: 14px;
+  font-family: sans-serif;
+  position: relative;
+  top: -19px;
+  color: white;
+}
+.subscribe {
+  background-color: #003d33;
+  height: 50px;
+}
+.subscribe .flc {
+  display: flex;
+  gap: 15px;
+}
+.subscribe .flc .text {
+  position: relative;
+  top: -40px;
+}
+.subscribe input {
+  position: relative;
+  right: -660px;
+  top: -115px;
+  width: 370px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  border: none;
+}
+.subscribe input:focus {
+  outline: none;
+}
+footer {
+  position: relative;
+  bottom: -382px;
+  background: #002f2a;
+  padding: 70px 210px;
+  font-family: sans-serif;
+}
+footer .flex {
+  display: flex;
+  gap: 50px;
+}
+
+footer img {
+  width: 260px;
+}
+
+footer h3 {
+  color: white;
+}
+
+footer p {
+  color: #e8e8df;
+  font-size: 15px;
+  position: relative;
+  right: -12px;
+}
+
+footer ul {
+  color: #e8e8df;
+  list-style: none;
+  position: relative;
+  left: -37px;
+  line-height: 1.9;
+  cursor: pointer;
+}
+footer ul li {
+  transition: 0.3s;
+}
+footer .social {
+  font-size: 17px;
+  color: white;
+  position: relative;
+  bottom: -18px;
+  display: flex;
+  gap: 20px;
+  right: -100px;
+}
+footer .social a {
+  color: white;
+  border: 1px solid lightgrey;
+  height: 35px;
+  width: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+footer .destinations {
+  position: relative;
+  right: -80px;
+}
+
+footer .links {
+  position: relative;
+  right: -70px;
+}
+footer ul li:hover {
+  text-decoration: underline;
+}
+footer .social a:hover {
+  transform: translateY(-3px);
+}
